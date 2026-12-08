@@ -1,0 +1,515 @@
+[
+  {
+    "name": "Side cover 2",
+    "stencil_value": 1,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Side cover-1",
+    "stencil_value": 2,
+    "pixels": 543870,
+    "score": 0.7877996563911438,
+    "contrast": 1.2426221370697021,
+    "shift": [
+      4,
+      8
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1038,
+      622,
+      1914,
+      1319
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Large_washer-2",
+    "stencil_value": 3,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Large_washer-3",
+    "stencil_value": 4,
+    "pixels": 40,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Large_washer-4",
+    "stencil_value": 5,
+    "pixels": 37,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Large_washer-5",
+    "stencil_value": 6,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Large_washer-1",
+    "stencil_value": 7,
+    "pixels": 58,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Small_Washer_2",
+    "stencil_value": 8,
+    "pixels": 1513,
+    "score": 0.877861499786377,
+    "contrast": 4.445072650909424,
+    "shift": [
+      -4,
+      -28
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1079,
+      1206,
+      1079,
+      1235
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Small_Washer_1",
+    "stencil_value": 9,
+    "pixels": 1000,
+    "score": 0.9290212988853455,
+    "contrast": 3.1452908515930176,
+    "shift": [
+      20,
+      12
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1072,
+      684,
+      1072,
+      715
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M10_5",
+    "stencil_value": 10,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M10_4",
+    "stencil_value": 11,
+    "pixels": 24,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M10_3",
+    "stencil_value": 12,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M10_2",
+    "stencil_value": 13,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M10_1",
+    "stencil_value": 14,
+    "pixels": 60,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M10_5",
+    "stencil_value": 15,
+    "pixels": 4292,
+    "score": 0.41619881987571716,
+    "contrast": 4.375164985656738,
+    "shift": [
+      -28,
+      40
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      548,
+      1332,
+      584,
+      1467
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M10_4",
+    "stencil_value": 16,
+    "pixels": 1746,
+    "score": 0.8493056893348694,
+    "contrast": 2.606336832046509,
+    "shift": [
+      -28,
+      12
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1192,
+      686,
+      1192,
+      701
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M10_3",
+    "stencil_value": 17,
+    "pixels": 787,
+    "score": 0.9837929606437683,
+    "contrast": 2.5428121089935303,
+    "shift": [
+      28,
+      24
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1672,
+      1314,
+      1696,
+      1314
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M10_2",
+    "stencil_value": 18,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M10_1",
+    "stencil_value": 19,
+    "pixels": 4752,
+    "score": 0.7614845037460327,
+    "contrast": 4.172591209411621,
+    "shift": [
+      0,
+      24
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      505,
+      413,
+      545,
+      559
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M8_6",
+    "stencil_value": 20,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M8_5",
+    "stencil_value": 21,
+    "pixels": 66,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M8_4",
+    "stencil_value": 22,
+    "pixels": 122,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M8_3",
+    "stencil_value": 23,
+    "pixels": 129,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M8_2",
+    "stencil_value": 24,
+    "pixels": 2267,
+    "score": 0.9806210398674011,
+    "contrast": 4.021264553070068,
+    "shift": [
+      -60,
+      0
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1796,
+      1313,
+      1821,
+      1313
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Nuts_M8_1",
+    "stencil_value": 25,
+    "pixels": 30,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M8_6",
+    "stencil_value": 26,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M8_5",
+    "stencil_value": 27,
+    "pixels": 0,
+    "score": NaN,
+    "contrast": NaN,
+    "shift": [
+      0,
+      0
+    ],
+    "status": "NOT_VISIBLE",
+    "bbox": null,
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M8_4",
+    "stencil_value": 28,
+    "pixels": 11937,
+    "score": 0.7102398872375488,
+    "contrast": 3.588979959487915,
+    "shift": [
+      4,
+      8
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1080,
+      1167,
+      1195,
+      1301
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M8_3",
+    "stencil_value": 29,
+    "pixels": 11617,
+    "score": 0.7982122898101807,
+    "contrast": 3.3275082111358643,
+    "shift": [
+      -4,
+      12
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      1753,
+      1164,
+      1871,
+      1294
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M8_2",
+    "stencil_value": 30,
+    "pixels": 12172,
+    "score": 0.24873864650726318,
+    "contrast": 1.463588833808899,
+    "shift": [
+      60,
+      -24
+    ],
+    "status": "ABSENT",
+    "bbox": [
+      1073,
+      651,
+      1192,
+      786
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Bolts_M8_1",
+    "stencil_value": 31,
+    "pixels": 12333,
+    "score": 0.1814069151878357,
+    "contrast": 2.5638935565948486,
+    "shift": [
+      24,
+      -28
+    ],
+    "status": "ABSENT",
+    "bbox": [
+      1766,
+      658,
+      1888,
+      791
+    ],
+    "rel_std": NaN
+  },
+  {
+    "name": "Box",
+    "stencil_value": 32,
+    "pixels": 1683406,
+    "score": 0.7624630928039551,
+    "contrast": 1.4415156841278076,
+    "shift": [
+      0,
+      8
+    ],
+    "status": "PRESENT",
+    "bbox": [
+      535,
+      288,
+      2371,
+      1611
+    ],
+    "rel_std": NaN
+  }
+]

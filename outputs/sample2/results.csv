@@ -1,0 +1,33 @@
+part,stencil_value,pixels,status,ncc,contrast,rel_std
+Side cover 2,1,0,NOT_VISIBLE,nan,nan,nan
+Side cover-1,2,543870,PRESENT,0.788,1.243,nan
+Large_washer-2,3,0,NOT_VISIBLE,nan,nan,nan
+Large_washer-3,4,40,NOT_VISIBLE,nan,nan,nan
+Large_washer-4,5,37,NOT_VISIBLE,nan,nan,nan
+Large_washer-5,6,0,NOT_VISIBLE,nan,nan,nan
+Large_washer-1,7,58,NOT_VISIBLE,nan,nan,nan
+Small_Washer_2,8,1513,PRESENT,0.878,4.445,nan
+Small_Washer_1,9,1000,PRESENT,0.929,3.145,nan
+Nuts_M10_5,10,0,NOT_VISIBLE,nan,nan,nan
+Nuts_M10_4,11,24,NOT_VISIBLE,nan,nan,nan
+Nuts_M10_3,12,0,NOT_VISIBLE,nan,nan,nan
+Nuts_M10_2,13,0,NOT_VISIBLE,nan,nan,nan
+Nuts_M10_1,14,60,NOT_VISIBLE,nan,nan,nan
+Bolts_M10_5,15,4292,PRESENT,0.416,4.375,nan
+Bolts_M10_4,16,1746,PRESENT,0.849,2.606,nan
+Bolts_M10_3,17,787,PRESENT,0.984,2.543,nan
+Bolts_M10_2,18,0,NOT_VISIBLE,nan,nan,nan
+Bolts_M10_1,19,4752,PRESENT,0.761,4.173,nan
+Nuts_M8_6,20,0,NOT_VISIBLE,nan,nan,nan
+Nuts_M8_5,21,66,NOT_VISIBLE,nan,nan,nan
+Nuts_M8_4,22,122,NOT_VISIBLE,nan,nan,nan
+Nuts_M8_3,23,129,NOT_VISIBLE,nan,nan,nan
+Nuts_M8_2,24,2267,PRESENT,0.981,4.021,nan
+Nuts_M8_1,25,30,NOT_VISIBLE,nan,nan,nan
+Bolts_M8_6,26,0,NOT_VISIBLE,nan,nan,nan
+Bolts_M8_5,27,0,NOT_VISIBLE,nan,nan,nan
+Bolts_M8_4,28,11937,PRESENT,0.710,3.589,nan
+Bolts_M8_3,29,11617,PRESENT,0.798,3.328,nan
+Bolts_M8_2,30,12172,ABSENT,0.249,1.464,nan
+Bolts_M8_1,31,12333,ABSENT,0.181,2.564,nan
+Box,32,1683406,PRESENT,0.762,1.442,nan

@@ -1,0 +1,33 @@
+part,stencil_value,pixels,status,ncc,contrast,rel_std
+side_cover,1,4333,PRESENT,0.654,3.306,nan
+box,2,2672169,PRESENT,0.579,1.118,nan
+slanted_plate,3,358,NOT_VISIBLE,nan,nan,nan
+small_washer_2,4,700,PRESENT,0.895,2.390,nan
+small_washer_1,5,531,NOT_VISIBLE,nan,nan,nan
+large_washer_5,6,14443,PRESENT,0.475,2.305,0.617
+large_washer_4,7,25535,PRESENT,0.457,1.751,0.824
+large_washer_3,8,12775,PRESENT,0.602,2.395,1.150
+large_washer_2,9,17200,PRESENT,0.492,2.162,0.907
+large_washer_1,10,23418,PRESENT,0.468,2.346,1.036
+M10_nuts_5,11,291,NOT_VISIBLE,nan,nan,nan
+M10_nuts_4,12,211,NOT_VISIBLE,nan,nan,nan
+M10_nuts_3,13,199,NOT_VISIBLE,nan,nan,nan
+M10_nuts_2,14,72,NOT_VISIBLE,nan,nan,nan
+M10_nuts_1,15,105,NOT_VISIBLE,nan,nan,nan
+M8_nuts_3,16,6916,PRESENT,0.603,2.109,nan
+M8_nuts_6,17,267,NOT_VISIBLE,nan,nan,nan
+M8_nuts_5,18,114,NOT_VISIBLE,nan,nan,nan
+M8_nuts_4,19,84,NOT_VISIBLE,nan,nan,nan
+M8_nuts_1,20,394,NOT_VISIBLE,nan,nan,nan
+M8_nuts_2,21,109,NOT_VISIBLE,nan,nan,nan
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,20258,PRESENT,0.468,2.439,1.199
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,24811,PRESENT,0.477,1.909,1.009
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,30763,PRESENT,0.464,2.414,1.232
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,31493,ABSENT,0.305,1.846,0.451
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,20102,PRESENT,0.264,2.369,0.991
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,3107,PRESENT,0.381,2.762,nan
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,18,NOT_VISIBLE,nan,nan,nan
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,0,NOT_VISIBLE,nan,nan,nan
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,0,NOT_VISIBLE,nan,nan,nan
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,0,NOT_VISIBLE,nan,nan,nan
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,5565,PRESENT,0.800,2.645,nan
